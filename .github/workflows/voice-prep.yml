@@ -1,0 +1,47 @@
+name: voice-prep
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project slug"
+        required: true
+        default: "alves-reis"
+      fix:
+        description: "Caption fixes, e.g. boughs=bows (optional)"
+        required: false
+        default: ""
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      P: projects/${{ inputs.project }}
+      FIX: ${{ inputs.fix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ffmpeg and Python deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libsndfile1
+          pip install numpy soundfile faster-whisper
+      - name: Step 3 - tighten (speed 1.0, silence only, never clips words)
+        run: |
+          mkdir -p "$P/work"
+          python3 tools/tighten_voice.py "$P/voice.mp3" "$P/work/voice_tight.wav"
+      - name: Step 4 - timing (whisper word timestamps)
+        run: python3 tools/timing.py "$P/work/voice_tight.wav" "$P/script.txt" --out "$P/work"
+      - name: Step 5 - captions
+        run: |
+          if [ -n "$FIX" ]; then
+            python3 tools/captions.py "$P/work/words.json" "$P/work/captions.ass" --fix "$FIX"
+          else
+            python3 tools/captions.py "$P/work/words.json" "$P/work/captions.ass"
+          fi
+          python3 -c "import json,sys; print(' '.join(w['w'] for w in json.load(open(sys.argv[1]))))" "$P/work/words.json" > "$P/work/words_readback.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-prep-${{ inputs.project }}
+          path: ${{ env.P }}/work
