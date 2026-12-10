@@ -1,0 +1,45 @@
+name: stills
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project slug"
+        required: true
+        default: "alves-reis"
+      frames:
+        description: "Frames, e.g. 10,150,420 or 0-90"
+        required: true
+        default: "0"
+      step:
+        description: "Step for ranges"
+        required: false
+        default: "1"
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      WEB: projects/${{ inputs.project }}/web
+      FRAMES: ${{ inputs.frames }}
+      STEP: ${{ inputs.step }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install playwright and pillow
+        run: |
+          npm i --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+          pip install pillow
+      - name: Render stills (swiftshader, cloud check only)
+        run: node tools/render.mjs stills "$FRAMES" "$STEP"
+      - name: Contact sheet
+        run: python3 tools/sheet.py stills stills/sheet.jpg 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stills-${{ inputs.project }}
+          path: stills
