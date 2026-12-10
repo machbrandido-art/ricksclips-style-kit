@@ -1,0 +1,251 @@
+{
+ "duration": 65.447771,
+ "frames30": 1963,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   3.755729
+  ],
+  [
+   4.377187,
+   9.351521
+  ],
+  [
+   10.009437,
+   10.64925
+  ],
+  [
+   10.870771,
+   12.840354
+  ],
+  [
+   13.177687,
+   17.8725
+  ],
+  [
+   18.386812,
+   22.079208
+  ],
+  [
+   22.619104,
+   23.369917
+  ],
+  [
+   23.720396,
+   26.138
+  ],
+  [
+   26.316479,
+   29.274146
+  ],
+  [
+   29.952083,
+   30.890708
+  ],
+  [
+   31.139333,
+   32.44875
+  ],
+  [
+   32.645167,
+   33.49125
+  ],
+  [
+   33.829812,
+   35.364021
+  ],
+  [
+   35.707792,
+   36.62975
+  ],
+  [
+   37.032167,
+   40.255896
+  ],
+  [
+   40.667667,
+   42.783167
+  ],
+  [
+   43.255812,
+   44.798812
+  ],
+  [
+   45.163562,
+   47.908917
+  ],
+  [
+   48.054812,
+   50.023542
+  ],
+  [
+   50.667792,
+   53.333625
+  ],
+  [
+   53.82425,
+   57.277125
+  ],
+  [
+   57.857312,
+   60.116521
+  ],
+  [
+   60.519917,
+   64.955312
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "This man tries to buy the bank of Portugal with money its own printer made for him.",
+   "s": 0.0,
+   "e": 3.62
+  },
+  {
+   "text": "You see,",
+   "s": 4.34,
+   "e": 4.56
+  },
+  {
+   "text": "it's 1924 and Alvis race is fresh out of jail with big dreams and an empty wallet.",
+   "s": 4.72,
+   "e": 9.2
+  },
+  {
+   "text": "His buddy laughs,",
+   "s": 9.9,
+   "e": 10.42
+  },
+  {
+   "text": "you rich,",
+   "s": 10.72,
+   "e": 11.12
+  },
+  {
+   "text": "you can't even afford the laugh I'm doing.",
+   "s": 11.32,
+   "e": 12.7
+  },
+  {
+   "text": "Though race types of fake contract forges the bank boss's signatures and gets it stamped all official.",
+   "s": 13.12,
+   "e": 17.6
+  },
+  {
+   "text": "His partner carries it to London to the very company that prints Portugal's money.",
+   "s": 18.42,
+   "e": 21.9
+  },
+  {
+   "text": "And they say yes.",
+   "s": 22.62,
+   "e": 23.3
+  },
+  {
+   "text": "200 ,000 notes rolling off the real plates,",
+   "s": 23.7,
+   "e": 25.84
+  },
+  {
+   "text": "almost 1 % of the whole country's economy packed in crates.",
+   "s": 26.3,
+   "e": 28.94
+  },
+  {
+   "text": "In the printer frowns.",
+   "s": 28.94,
+   "e": 30.86
+  },
+  {
+   "text": "Sir,",
+   "s": 31.04,
+   "e": 31.24
+  },
+  {
+   "text": "these serial numbers already exist.",
+   "s": 31.38,
+   "e": 33.22
+  },
+  {
+   "text": "Relax will stamp them in Gola.",
+   "s": 33.78,
+   "e": 35.22
+  },
+  {
+   "text": "He never stamps a thing.",
+   "s": 35.62,
+   "e": 36.46
+  },
+  {
+   "text": "By June,",
+   "s": 37.02,
+   "e": 37.32
+  },
+  {
+   "text": "race opens his own bank and hands out loans like napkins.",
+   "s": 37.38,
+   "e": 40.04
+  },
+  {
+   "text": "Then he starts grabbing shares of the bank of Portugal.",
+   "s": 40.64,
+   "e": 42.44
+  },
+  {
+   "text": "Wait,",
+   "s": 43.22,
+   "e": 43.32
+  },
+  {
+   "text": "why would a forger want that bank?",
+   "s": 43.34,
+   "e": 44.58
+  },
+  {
+   "text": "You see,",
+   "s": 45.12,
+   "e": 45.38
+  },
+  {
+   "text": "whoever controls it can bury the investigation.",
+   "s": 45.54,
+   "e": 47.5
+  },
+  {
+   "text": "It's like a burglar buying the police station.",
+   "s": 48.08,
+   "e": 49.74
+  },
+  {
+   "text": "But in December,",
+   "s": 50.62,
+   "e": 51.06
+  },
+  {
+   "text": "a teller in Porto squints at one crisp note.",
+   "s": 51.32,
+   "e": 53.26
+  },
+  {
+   "text": "Inspectors tear through the stacks and find two notes with the exact same number.",
+   "s": 53.84,
+   "e": 57.14
+  },
+  {
+   "text": "Race sales home from Africa straight into handcuffs.",
+   "s": 57.67,
+   "e": 59.82
+  },
+  {
+   "text": "And all of Lisbon stampedes to the bank,",
+   "s": 60.5,
+   "e": 62.12
+  },
+  {
+   "text": "waving perfectly printed money that nobody trusts.",
+   "s": 62.4,
+   "e": 64.68
+  }
+ ]
+}
